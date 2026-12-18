@@ -1,0 +1,4 @@
+Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Valid JSON (%)
+Baseline,66.79,69.18,54.12,52.08,100.0
+Fine-Tuned V1,66.04,67.7,69.67,65.99,100.0
+Fine-Tuned V2,63.4,65.1,67.53,62.89,100.0
